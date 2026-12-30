@@ -1,0 +1,7 @@
+gymnasium==0.29.1
+stable-baselines3==2.2.1
+imitation==1.0.0
+numpy>=1.26,<2
+matplotlib>=3.8,<4
+torch>=2.2
+tensorboard>=2.14
