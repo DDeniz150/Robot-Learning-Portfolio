@@ -524,9 +524,9 @@ AIRL paper notation:
    f(s,a,s') = g(s,a) + gamma h(s') - h(s)
 
 So in imitation:
-   g  � BasicRewardNet
-   h  � BasicPotentialMLP
-   f  � ShapedRewardNet.forward(...)
+   g -> BasicRewardNet
+   h -> BasicPotentialMLP
+   f -> ShapedRewardNet.forward(...)
 """)
 
 

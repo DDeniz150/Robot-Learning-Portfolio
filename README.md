@@ -1,6 +1,6 @@
 # Robot Learning Portfolio
 
-**Deniz Durmusoglu** - M.Sc. Computer Science, Technische Universit�t Berlin
+**Deniz Durmusoglu** | M.Sc. Computer Science, TU Berlin
 
 A selection of my practical academic work in robot learning, reinforcement learning and simulation, with an emphasis on learning dynamics, learning from demonstrations, and continuous-control manipulation. The projects are organized by research problem, with experimental implementations and available results.
 
